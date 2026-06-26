@@ -1,0 +1,29 @@
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.link {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  background-color: #4f7df3;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.link:hover {
+  background-color: #3568e6;
+}

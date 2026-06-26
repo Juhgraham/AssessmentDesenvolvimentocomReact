@@ -1,0 +1,30 @@
+.card {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    background: white;
+    text-align: center;
+  }
+  .voltar {
+    display: inline-block;
+    margin-bottom: 16px;
+    text-decoration: none;
+    color: #4f7df3;
+    font-weight: bold;
+  }
+
+  .btn {
+    background-color: #4f7df3;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .btn:hover {
+    background-color: #3568e6;
+  }
